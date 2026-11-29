@@ -134,6 +134,23 @@
    "owner_id": "N3bvQq0xN43PEgibF3TonONRYrpWWQzA"
   },
   {
+   "id": "01a226a7-b284-778e-9fd7-062a9cc5b5f4",
+   "title": "VCS月例行聚會",
+   "description": "太空站例行聚會 玩家創作交流、社群分享、歡迎大家一起來！",
+   "time_start": "2026-12-05 13:00:00+00",
+   "time_end": "2026-12-05 13:30:00+00",
+   "instance_type": "group_public",
+   "group_name": "VCS社群太空站",
+   "type": "comm",
+   "group_id": "grp_12089843-6933-4d03-b80b-0295b2fe4130",
+   "cal_id": "cal_8180470e-d740-44d4-93b5-c17c1799eefb",
+   "poster": "/img/6/poster.jpg",
+   "tags": [],
+   "platform": "pq",
+   "recurring_complete": true,
+   "cancelled": false
+  },
+  {
    "id": "01a22275-6efb-71a2-b15f-b821120e212c",
    "title": "週遊社[射]",
    "description": "活動內容：自製Airsoft⁄Speedsoft地圖，仿照現實世界遊玩\n注意事項：無須準備即可參加，如欲使用自己的模型，請確保模型大小小魚50MB，且能明顯切換紅⁄黃兩色\n相關連結：請參考X․com＠PAEW_VRC",
@@ -143,7 +160,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/7/poster.jpg",
    "tags": [
     "射擊",
     "Airsoft",
@@ -166,7 +183,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/7/poster.jpg",
+   "poster": "/img/8/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -186,7 +203,7 @@
    "group_name": "Moshi Mochi is inviting you",
    "type": "shop",
    "group_id": "grp_6995027f-b8f0-4d83-b855-be1a4f0de133",
-   "poster": "/img/8/poster.jpg",
+   "poster": "/img/9/poster.jpg",
    "tags": [
     "maidcafe",
     "女僕cafe",
@@ -201,5 +218,5 @@
    "owner_id": "nAbPfUimwjKhigFeqwIn0yT25iJN3nsA"
   }
  ],
- "updated_at": "2026-11-29T07:39:06.004Z"
+ "updated_at": "2026-11-29T09:39:06.403Z"
 }
