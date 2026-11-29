@@ -175,7 +175,31 @@
    "recurring_number": 1,
    "recurring_complete": false,
    "cancelled": false
+  },
+  {
+   "id": "01a2263c-ca1b-73ae-80ad-b21ea8f371c7",
+   "title": "🌺 Pétillant 🌺 女僕及執事Cafe",
+   "description": "【🌺全新VRChat 活動🌺】  \n\nPétillant-一個來自法國的詞語, 有著閃閃發光 ,充滿活力的意思。 \n\n 在優雅，恬靜，和暖的小庭院裡，你的女僕和執事在等著你回家。   🌺\n放下現實中的煩惱和糾結，在這裡感受一場溫暖的相遇吧！  💞\n\n📅舉辦日期：12月19日（六）晚上9:30（GMT+8)  \n\n請追蹤官方Twitter帳號 @petillant_vrc，獲取活動最新消息",
+   "time_start": "2026-12-19 13:30:00+00",
+   "time_end": "2026-12-19 15:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "Moshi Mochi is inviting you",
+   "type": "shop",
+   "group_id": "grp_6995027f-b8f0-4d83-b855-be1a4f0de133",
+   "poster": "/img/8/poster.jpg",
+   "tags": [
+    "maidcafe",
+    "女僕cafe",
+    "女僕",
+    "roleplay",
+    "執事",
+    "音樂"
+   ],
+   "platform": "p",
+   "recurring_complete": true,
+   "cancelled": false,
+   "owner_id": "nAbPfUimwjKhigFeqwIn0yT25iJN3nsA"
   }
  ],
- "updated_at": "2026-11-29T03:54:05.056Z"
+ "updated_at": "2026-11-29T07:39:06.004Z"
 }
