@@ -1,30 +1,6 @@
 {
  "data": [
   {
-   "id": "01a21d85-86f5-7064-ade7-9b1b9d70b127",
-   "title": "週遊社[戰]",
-   "description": "活動內容：冷兵器PVP迷宮大亂鬥\n注意事項：\n1） 必須要有VR\n2） 有公開模型可用，自備者須加裝https˸⁄⁄8ya․booth․pm⁄items⁄5945340\n3） 自備模型者須優化模型，模型大小≺50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
-   "time_start": "2026-12-04 14:00:00+00",
-   "time_end": "2026-12-04 15:00:00+00",
-   "instance_type": "group_plus",
-   "group_name": "週遊社",
-   "type": "game",
-   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/0/poster.jpg",
-   "tags": [
-    "兵器",
-    "戰鬥",
-    "迷宮",
-    "遊戲",
-    "PVP"
-   ],
-   "platform": "p",
-   "recurring_mode": "week",
-   "recurring_number": 1,
-   "recurring_complete": false,
-   "cancelled": false
-  },
-  {
    "id": "01a2256c-4727-7106-95b0-20a2cee9012d",
    "title": "阿德勒心理學沉浸式讀書會｜《阿德勒教你面對人生困境》第五夜：人生的任務與勇氣",
    "description": "「人並不是因為太忙而無法面對人際關係；恰恰相反，是因為想逃避交友與愛的任務，才讓自己變得這麼忙。」\n\n在學會退出與他人的盲目比較後，我們該如何帶著勇氣走入真實的人際連結？在《阿德勒教你面對人生困境》第五夜中，我們將深入第六章，完整拆解阿德勒心理學最經典的「三大人生任務——工作、交友與愛」，看穿我們習慣用來逃避關係的「人生的謊言」，學習從有條件的「信用」跨向無條件的「信任」。有書夥伴可翻閱第六章對照，沒書夥伴亦能輕鬆理解生活案例。\n\n<size=130%><b>✦ 本夜精讀焦點（第六章全章）：</b></size>\n\n<pos=0em>1.<indent=2.25em>人生的謊言：剖析「工作狂」與「我很忙」背後的逃避目的，為何任務越拖延越難解決？</indent>\n<pos=0em>2.<indent=2.25em>工作的任務：人類透過分工合作建立社會網絡，在有條件的「信用」中找到安身之處。</indent>\n<pos=0em>3.<indent=2.25em>交友的任務：跨越沒有擔保的恐懼，練習先伸出手去相信的「無條件信任」。</indent>\n<pos=0em>4.<indent=2.25em>愛的任務：從「遠看富士山」到「近看凹凸岩石」，學習不控制、不依賴的自立之愛。</indent>\n\n<size=130%><b>✦ 空間守則與特色：</b></size>\n\n<pos=0em>1.<indent=2.25em>扎實原著故事與生活實例：貼合章節脈絡，有書沒書都能獲得深刻啟發。</indent>\n<pos=0em>2.<indent=2.25em>零社交壓力：徹底尊重課題分離，絕不強迫開麥，全程閉麥聆聽或文字交流皆大歡迎。</indent>\n<pos=0em>3.<indent=2.25em>平等橫向場域：不說教、不批判，陪伴大家在安全無壓力的環境中自我覺察。</indent>\n\n<size=130%><b>✦ 入場須知：</b></size>\n\n房型為群組加（Group+），請先加入主辦人（ID：神奇狗狗）之 VRChat 群組即可直接 Join 入場。活動 19:20 集合、19:30 開始，全程不鎖房，歡迎隨時自由加入共讀。",
@@ -34,7 +10,7 @@
    "group_name": "VRC阿德勒同好會",
    "type": "talk",
    "group_id": "grp_562b5e81-1acc-4d7f-813d-ed014d17feb9",
-   "poster": "/img/1/poster.jpg",
+   "poster": "/img/0/poster.jpg",
    "tags": [
     "讀書會阿德勒",
     "岸見一郎",
@@ -58,7 +34,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/2/poster.jpg",
+   "poster": "/img/1/poster.jpg",
    "tags": [
     "射擊",
     "Airsoft",
@@ -82,7 +58,7 @@
    "type": "comm",
    "group_id": "grp_12089843-6933-4d03-b80b-0295b2fe4130",
    "cal_id": "cal_8180470e-d740-44d4-93b5-c17c1799eefb",
-   "poster": "/img/3/poster.jpg",
+   "poster": "/img/2/poster.jpg",
    "tags": [],
    "platform": "pq",
    "recurring_complete": true,
@@ -98,7 +74,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/4/poster.jpg",
+   "poster": "/img/3/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -118,7 +94,7 @@
    "group_name": "週遊社",
    "type": "comm",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/4/poster.jpg",
    "tags": [
     "書籍",
     "聊天"
@@ -139,7 +115,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "遊戲",
     "任務",
@@ -162,10 +138,34 @@
    "group_name": "週遊社",
    "type": "gather",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/7/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "咖啡廳",
     "桌遊"
+   ],
+   "platform": "p",
+   "recurring_mode": "week",
+   "recurring_number": 1,
+   "recurring_complete": false,
+   "cancelled": false
+  },
+  {
+   "id": "01a24192-9b36-71b4-ae18-4395f95eb898",
+   "title": "週遊社[戰]",
+   "description": "活動內容：冷兵器PVP迷宮大亂鬥\n注意事項：\n1） 必須要有VR\n2） 有公開模型可用，自備者須加裝https˸⁄⁄8ya․booth․pm⁄items⁄5945340\n3） 自備模型者須優化模型，模型大小≺50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
+   "time_start": "2026-12-11 14:00:00+00",
+   "time_end": "2026-12-11 15:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "週遊社",
+   "type": "game",
+   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
+   "poster": "/img/7/poster.jpg",
+   "tags": [
+    "兵器",
+    "戰鬥",
+    "迷宮",
+    "遊戲",
+    "PVP"
    ],
    "platform": "p",
    "recurring_mode": "week",
@@ -221,5 +221,5 @@
    "owner_id": "nAbPfUimwjKhigFeqwIn0yT25iJN3nsA"
   }
  ],
- "updated_at": "2026-12-04T14:02:41.061Z"
+ "updated_at": "2026-12-04T15:02:41.281Z"
 }
