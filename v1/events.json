@@ -90,6 +90,30 @@
    "cancelled": false
   },
   {
+   "id": "01a248c3-f36a-76f5-acdc-ebaa9bb1e14a",
+   "title": "阿德勒心理學沉浸式讀書會｜《阿德勒教你面對人生困境》第六夜（完結篇）：在有限生命裡活出「存在」的價值",
+   "description": "「重要的不是你被給予了什麼，而是你如何使用這些被給予的事物；人生有限，但對於活得有價值而言，已經十分長了。」\n\n經歷五週的深度探索，本週六《阿德勒教你面對人生困境》將迎來溫暖而深刻的圓滿完結篇！我們將深入書本第七章至終章，直面每個人都會遇到的衰老、疾病與有限生命議題，學習從殘酷的「行為績效評價」轉向無條件接納的「存在層級價值」，體會阿德勒所說「要認真，但不要太過嚴肅」的活著的喜悅。有書夥伴可翻閱最後章節對照，沒書夥伴亦能輕鬆理解生命故事。\n\n✦ 本夜精讀焦點（第七章～終章）：\n<pos=0em>1.<indent=2.25em>存在層級的價值：從岸見一郎心肌梗塞臥床與陪伴母親的真實經歷，理解為何「存在本身就是貢獻」。</indent>\n<pos=0em>2.<indent=2.25em>不把死亡當敵人：看穿「面向未來的原因論」，不因害怕終有結束而在當下提前退縮。</indent>\n<pos=0em>3.<indent=2.25em>好好地活著（Living well）：停止懊惱自己拿到了什麼牌，專注於如何運用當下的時間對共同體做出有益的行動。</indent>\n<pos=0em>4.<indent=2.25em>一邊快樂地遊戲，一邊生活：卸下完美主義的緊繃感，在當下的每一個舞步裡感受活著的喜悅。</indent>\n\n✦ 空間守則與特色：\n<pos=0em>1.<indent=2.25em>扎實原著故事與生活實例：貼合章節脈絡，有書沒書都能獲得深刻啟發。</indent>\n<pos=0em>2.<indent=2.25em>零社交壓力：徹底尊重課題分離，絕不強迫開麥，全程閉麥聆聽或文字交流皆大歡迎。</indent>\n<pos=0em>3.<indent=2.25em>平等橫向場域：不說教、不批判，陪伴大家在安全無壓力的環境中自我覺察。</indent>\n\n✦ 入場須知：\n房型為群組加（Group+），請先加入主辦人（ID：神奇狗狗）之 VRChat 群組即可直接 Join 入場。活動 19:20 集合、19:30 開始，全程不鎖房，歡迎隨時自由加入共讀。",
+   "time_start": "2026-12-12 11:20:00+00",
+   "time_end": "2026-12-12 13:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "VRC阿德勒同好會",
+   "type": "talk",
+   "group_id": "grp_562b5e81-1acc-4d7f-813d-ed014d17feb9",
+   "poster": "/img/4/poster.jpg",
+   "tags": [
+    "讀書會阿德勒",
+    "岸見一郎",
+    "完結篇",
+    "心理學",
+    "交流",
+    "靜聽OK"
+   ],
+   "platform": "pq",
+   "recurring_complete": true,
+   "cancelled": false,
+   "owner_id": "N3bvQq0xN43PEgibF3TonONRYrpWWQzA"
+  },
+  {
    "id": "01a24681-8c01-7499-be89-9eb3ea04b0a8",
    "title": "週遊社[射]",
    "description": "活動內容：自製Airsoft⁄Speedsoft地圖，仿照現實世界遊玩\n注意事項：無須準備即可參加，如欲使用自己的模型，請確保模型大小小魚50MB，且能明顯切換紅⁄黃兩色\n相關連結：請參考X․com＠PAEW_VRC",
@@ -99,7 +123,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/4/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "射擊",
     "Airsoft",
@@ -122,7 +146,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -143,7 +167,7 @@
    "type": "comm",
    "group_id": "grp_59bacc55-4ee5-40d1-b7dd-36bcd20f6aa3",
    "cal_id": "cal_f2406cd8-3a21-483f-9c3f-871e903fc7f1",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/7/poster.jpg",
    "tags": [
     "台港澳VRC交流會",
     "聊天",
@@ -165,7 +189,7 @@
    "group_name": "Moshi Mochi is inviting you",
    "type": "shop",
    "group_id": "grp_6995027f-b8f0-4d83-b855-be1a4f0de133",
-   "poster": "/img/7/poster.jpg",
+   "poster": "/img/8/poster.jpg",
    "tags": [
     "maidcafe",
     "女僕cafe",
@@ -180,5 +204,5 @@
    "owner_id": "nAbPfUimwjKhigFeqwIn0yT25iJN3nsA"
   }
  ],
- "updated_at": "2026-12-05T15:02:45.381Z"
+ "updated_at": "2026-12-06T00:32:47.214Z"
 }
