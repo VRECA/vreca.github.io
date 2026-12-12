@@ -1,24 +1,27 @@
 {
  "data": [
   {
-   "id": "01a246b8-80a9-7366-89a7-c1ef95976866",
-   "title": "週遊社[遊]",
-   "description": "活動內容：遊玩各種不同的VRC地圖\n注意事項：歡迎任何想玩遊戲的人，有VR的人更能玩得盡興，根據地圖內容來限制人數，且可能沒有VR會無法遊玩。活動過程中請保持尊重、包容、友善，並盡量優化模型，模型大小小於50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
-   "time_start": "2026-12-12 14:00:00+00",
-   "time_end": "2026-12-12 15:00:00+00",
+   "id": "01a23b2d-c741-726f-8bdf-2a07a2fdc92f",
+   "title": "12月份《台港澳VRC交流會》",
+   "description": "・每月舉辦一次的 VRChat 社群交流活動\n・提供安心、友善的交流環境\n・認識新朋友、接觸不同圈子與文化\n・設有話題配對TAG系統，方便破冰聊天\n・多個房間同步進行， 可自由往返",
+   "time_start": "2026-12-13 13:00:00+00",
+   "time_end": "2026-12-13 14:30:00+00",
    "instance_type": "group_plus",
-   "group_name": "週遊社",
-   "type": "game",
-   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
+   "group_name": "台港澳VRC活動文化推廣協會",
+   "type": "comm",
+   "group_id": "grp_59bacc55-4ee5-40d1-b7dd-36bcd20f6aa3",
+   "cal_id": "cal_f2406cd8-3a21-483f-9c3f-871e903fc7f1",
    "poster": "/img/0/poster.jpg",
    "tags": [
-    "遊戲"
+    "台港澳VRC交流會",
+    "聊天",
+    "交友",
+    "聯誼"
    ],
    "platform": "p",
-   "recurring_mode": "week",
-   "recurring_number": 1,
-   "recurring_complete": false,
-   "cancelled": false
+   "recurring_complete": true,
+   "cancelled": false,
+   "owner_id": "OTf4BDye2ehIYYO0cNdUnybKgGumrbgG"
   },
   {
    "id": "01a24ba8-4d4e-72ba-850d-81bfcb422bf9",
@@ -42,29 +45,6 @@
    "cancelled": false
   },
   {
-   "id": "01a23b2d-c741-726f-8bdf-2a07a2fdc92f",
-   "title": "12月份《台港澳VRC交流會》",
-   "description": "・每月舉辦一次的 VRChat 社群交流活動\n・提供安心、友善的交流環境\n・認識新朋友、接觸不同圈子與文化\n・設有話題配對TAG系統，方便破冰聊天\n・多個房間同步進行， 可自由往返",
-   "time_start": "2026-12-13 13:00:00+00",
-   "time_end": "2026-12-13 14:30:00+00",
-   "instance_type": "group_plus",
-   "group_name": "台港澳VRC活動文化推廣協會",
-   "type": "comm",
-   "group_id": "grp_59bacc55-4ee5-40d1-b7dd-36bcd20f6aa3",
-   "cal_id": "cal_f2406cd8-3a21-483f-9c3f-871e903fc7f1",
-   "poster": "/img/2/poster.jpg",
-   "tags": [
-    "台港澳VRC交流會",
-    "聊天",
-    "交友",
-    "聯誼"
-   ],
-   "platform": "p",
-   "recurring_complete": true,
-   "cancelled": false,
-   "owner_id": "OTf4BDye2ehIYYO0cNdUnybKgGumrbgG"
-  },
-  {
    "id": "01a24bdf-3ecd-717c-93f9-4f4db17b15bd",
    "title": "週遊社[公]",
    "description": "活動內容：小團體玩圖達成目標，挑戰自我\n注意事項：工作人員發佈任務目標，大家一起努力達成，通常具有挑戰性\n相關連結：活動細節請參考X․com＠PAEW_VRC",
@@ -74,7 +54,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/3/poster.jpg",
+   "poster": "/img/2/poster.jpg",
    "tags": [
     "遊戲",
     "任務",
@@ -97,7 +77,7 @@
    "group_name": "週遊社",
    "type": "gather",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/4/poster.jpg",
+   "poster": "/img/3/poster.jpg",
    "tags": [
     "咖啡廳",
     "桌遊"
@@ -118,7 +98,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/4/poster.jpg",
    "tags": [
     "兵器",
     "戰鬥",
@@ -142,7 +122,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "射擊",
     "Airsoft",
@@ -165,7 +145,7 @@
    "group_name": "Moshi Mochi is inviting you",
    "type": "shop",
    "group_id": "grp_6995027f-b8f0-4d83-b855-be1a4f0de133",
-   "poster": "/img/7/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "maidcafe",
     "女僕cafe",
@@ -178,7 +158,27 @@
    "recurring_complete": true,
    "cancelled": false,
    "owner_id": "nAbPfUimwjKhigFeqwIn0yT25iJN3nsA"
+  },
+  {
+   "id": "01a26ac5-5e59-711e-8f4d-bc4d6e19b490",
+   "title": "週遊社[遊]",
+   "description": "活動內容：遊玩各種不同的VRC地圖\n注意事項：歡迎任何想玩遊戲的人，有VR的人更能玩得盡興，根據地圖內容來限制人數，且可能沒有VR會無法遊玩。活動過程中請保持尊重、包容、友善，並盡量優化模型，模型大小小於50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
+   "time_start": "2026-12-19 14:00:00+00",
+   "time_end": "2026-12-19 15:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "週遊社",
+   "type": "game",
+   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
+   "poster": "/img/7/poster.jpg",
+   "tags": [
+    "遊戲"
+   ],
+   "platform": "p",
+   "recurring_mode": "week",
+   "recurring_number": 1,
+   "recurring_complete": false,
+   "cancelled": false
   }
  ],
- "updated_at": "2026-12-12T14:03:18.210Z"
+ "updated_at": "2026-12-12T15:03:18.082Z"
 }
