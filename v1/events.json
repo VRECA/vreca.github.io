@@ -1,6 +1,29 @@
 {
  "data": [
   {
+   "id": "01a284ea-1215-7426-8f2e-1fd6af005062",
+   "title": "12⁄18（Fri） IN⁄Hideout［Opendeck］",
+   "description": "IN/UNReal本年度最後一場Opendeck\n\nOpendeck是自由報名上台的即興DJ活動。\n沒有預設風格，沒有固定名單，只有音樂與當下。\n沒人知道今晚到底會發生什麼事，\n歡迎來見證獨一無二的夜晚。",
+   "time_start": "2026-12-18 12:30:00+00",
+   "time_end": "2026-12-18 16:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "INUNReal",
+   "type": "dj",
+   "group_id": "grp_0d151b7f-8178-4f98-9f34-65eb43f2d7f6",
+   "cal_id": "cal_c23f7fe2-f0f5-4b2a-9a85-f3a0fb59c97a",
+   "poster": "/img/0/poster.jpg",
+   "tags": [
+    "INUNReal",
+    "vrdj",
+    "音樂",
+    "opendeck"
+   ],
+   "platform": "p",
+   "recurring_complete": true,
+   "cancelled": false,
+   "owner_id": "OTf4BDye2ehIYYO0cNdUnybKgGumrbgG"
+  },
+  {
    "id": "01a26567-9ec2-7289-9184-a093e5fef215",
    "title": "週遊社[廳]",
    "description": "活動內容：咖啡、酒精、遊戲、聊天\n活動特點：櫃台陪聊，專人帶玩，在無聊的VRC生活中增添一點樂趣\n注意事項：請使用50MB以內的模型\n相關連結：請參考X․com＠PAEW_VRC",
@@ -10,7 +33,7 @@
    "group_name": "週遊社",
    "type": "gather",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/0/poster.jpg",
+   "poster": "/img/1/poster.jpg",
    "tags": [
     "咖啡廳",
     "桌遊"
@@ -31,7 +54,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/1/poster.jpg",
+   "poster": "/img/2/poster.jpg",
    "tags": [
     "兵器",
     "戰鬥",
@@ -55,7 +78,7 @@
    "group_name": "VRC阿德勒同好會",
    "type": "talk",
    "group_id": "grp_562b5e81-1acc-4d7f-813d-ed014d17feb9",
-   "poster": "/img/2/poster.jpg",
+   "poster": "/img/3/poster.jpg",
    "tags": [
     "讀書會阿德勒",
     "岸見一郎",
@@ -80,7 +103,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/3/poster.jpg",
+   "poster": "/img/4/poster.jpg",
    "tags": [
     "射擊",
     "Airsoft",
@@ -103,7 +126,7 @@
    "group_name": "Moshi Mochi is inviting you",
    "type": "shop",
    "group_id": "grp_6995027f-b8f0-4d83-b855-be1a4f0de133",
-   "poster": "/img/4/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "maidcafe",
     "女僕cafe",
@@ -127,7 +150,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -147,7 +170,7 @@
    "group_name": "週遊社",
    "type": "comm",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/7/poster.jpg",
    "tags": [
     "書籍",
     "聊天"
@@ -168,7 +191,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/7/poster.jpg",
+   "poster": "/img/8/poster.jpg",
    "tags": [
     "遊戲",
     "任務",
@@ -182,5 +205,5 @@
    "cancelled": false
   }
  ],
- "updated_at": "2026-12-13T15:03:23.290Z"
+ "updated_at": "2026-12-17T16:53:42.082Z"
 }
