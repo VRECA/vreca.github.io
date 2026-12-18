@@ -24,30 +24,6 @@
    "owner_id": "OTf4BDye2ehIYYO0cNdUnybKgGumrbgG"
   },
   {
-   "id": "01a2659e-91c9-7297-89f0-57d4ee896767",
-   "title": "週遊社[戰]",
-   "description": "活動內容：冷兵器PVP迷宮大亂鬥\n注意事項：\n1） 必須要有VR\n2） 有公開模型可用，自備者須加裝https˸⁄⁄8ya․booth․pm⁄items⁄5945340\n3） 自備模型者須優化模型，模型大小≺50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
-   "time_start": "2026-12-18 14:00:00+00",
-   "time_end": "2026-12-18 15:00:00+00",
-   "instance_type": "group_plus",
-   "group_name": "週遊社",
-   "type": "game",
-   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/1/poster.jpg",
-   "tags": [
-    "兵器",
-    "戰鬥",
-    "迷宮",
-    "遊戲",
-    "PVP"
-   ],
-   "platform": "p",
-   "recurring_mode": "week",
-   "recurring_number": 1,
-   "recurring_complete": false,
-   "cancelled": false
-  },
-  {
    "id": "01a26b32-00a9-7584-87ac-51a699f61c3e",
    "title": "阿德勒心理學沉浸式讀書會｜特別番外篇：教育論 × 交友論（橫向關係、不責罵不稱讚與陪伴幫助術）",
    "description": "「教育的目標是『自立』，而協助他人自立的入口不是上對下的指導，而是把對方當成平起平坐夥伴的『尊敬』與『無條件信任』。」\n\n許多人以為「教育論」僅適用於親子或學校，然而在阿德勒心理學中，大人引導孩子的方式，正是我們在職場帶新人、與家人伴侶相處，甚至在 VRChat 中帶領新手與結交朋友的縮影。本週六特別番外篇結合《阿德勒教你面對人生困境》第七章與《被討厭的勇氣 二部曲》第四部，帶領大家拆解橫向溝通的核心技術，並在壓軸公開實戰「阿德勒陪伴幫助術四步驟」。\n\n✦ 本夜精讀焦點（教育 × 交友一體兩面）：\n<pos=0em>1.<indent=2.25em>教育不是工作，而是交友：破除權威指導思維，建立平起平坐的橫向信任關係。</indent>\n<pos=0em>2.<indent=2.25em>課題分離與卸下救世主重擔：區分「協助」與「介入控制」，把決定權與責任交還給對方。</indent>\n<pos=0em>3.<indent=2.25em>為什麼「不能責罵，也不能稱讚」：看穿稱讚背後的「有能力者對無能者」評價陷阱，改用「感謝與喜悅」喚醒貢獻感。</indent>\n<pos=0em>4.<indent=2.25em>賦予勇氣與「阿德勒陪伴幫助術四步驟」：學習把短處看成長處、擁有失敗的勇氣，並掌握「按暫停鍵做課題分離 ➔ 啟動同理心雷達 ➔ 構造對話鷹架 ➔ 留白核對交還發球權」的陪伴心法。</indent>\n\n✦ 空間守則與特色：\n<pos=0em>1.<indent=2.25em>扎實原著故事與生活實例：貼合章節脈絡，有書沒書都能獲得深刻啟發。</indent>\n<pos=0em>2.<indent=2.25em>零社交壓力：徹底尊重課題分離，絕不強迫開麥，全程閉麥聆聽或文字交流皆大歡迎。</indent>\n<pos=0em>3.<indent=2.25em>平等橫向場域：不說教、不批判，陪伴大家在安全無壓力的環境中自我覺察。</indent>\n\n✦ 入場須知：\n房型為群組加（Group+），請先加入主辦人（ID：神奇狗狗）之 VRChat 群組即可直接 Join 入場。活動 19:20 集合、19:30 開始，全程不鎖房，歡迎隨時自由加入共讀。",
@@ -57,7 +33,7 @@
    "group_name": "VRC阿德勒同好會",
    "type": "talk",
    "group_id": "grp_562b5e81-1acc-4d7f-813d-ed014d17feb9",
-   "poster": "/img/2/poster.jpg",
+   "poster": "/img/1/poster.jpg",
    "tags": [
     "讀書會阿德勒",
     "岸見一郎",
@@ -82,7 +58,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/3/poster.jpg",
+   "poster": "/img/2/poster.jpg",
    "tags": [
     "射擊",
     "Airsoft",
@@ -105,7 +81,7 @@
    "group_name": "Moshi Mochi is inviting you",
    "type": "shop",
    "group_id": "grp_6995027f-b8f0-4d83-b855-be1a4f0de133",
-   "poster": "/img/4/poster.jpg",
+   "poster": "/img/3/poster.jpg",
    "tags": [
     "maidcafe",
     "女僕cafe",
@@ -129,7 +105,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/4/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -149,7 +125,7 @@
    "group_name": "週遊社",
    "type": "comm",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "書籍",
     "聊天"
@@ -170,7 +146,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/7/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "遊戲",
     "任務",
@@ -193,10 +169,34 @@
    "group_name": "週遊社",
    "type": "gather",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/8/poster.jpg",
+   "poster": "/img/7/poster.jpg",
    "tags": [
     "咖啡廳",
     "桌遊"
+   ],
+   "platform": "p",
+   "recurring_mode": "week",
+   "recurring_number": 1,
+   "recurring_complete": false,
+   "cancelled": false
+  },
+  {
+   "id": "01a289aa-d20e-74d0-b86f-a3009351068f",
+   "title": "週遊社[戰]",
+   "description": "活動內容：冷兵器PVP迷宮大亂鬥\n注意事項：\n1） 必須要有VR\n2） 有公開模型可用，自備者須加裝https˸⁄⁄8ya․booth․pm⁄items⁄5945340\n3） 自備模型者須優化模型，模型大小≺50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
+   "time_start": "2026-12-25 14:00:00+00",
+   "time_end": "2026-12-25 15:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "週遊社",
+   "type": "game",
+   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
+   "poster": "/img/8/poster.jpg",
+   "tags": [
+    "兵器",
+    "戰鬥",
+    "迷宮",
+    "遊戲",
+    "PVP"
    ],
    "platform": "p",
    "recurring_mode": "week",
@@ -222,5 +222,5 @@
    "cancelled": false
   }
  ],
- "updated_at": "2026-12-18T14:03:46.717Z"
+ "updated_at": "2026-12-18T15:03:46.358Z"
 }
