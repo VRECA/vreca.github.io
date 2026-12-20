@@ -90,6 +90,30 @@
    "cancelled": false
   },
   {
+   "id": "01a290c9-1a81-73de-a449-1e5313f70dd3",
+   "title": "阿德勒心理學沉浸式讀書會｜《接受不完美的勇氣》第一夜：年末自我和解夜",
+   "description": "「不是 ONLY IF（若能克服缺點）I'm OK，而是 EVEN IF（就算有缺點）I'm OK。」\n\n迎接跨年前夕，VRC 阿德勒同好會正式開啟全新單元劇共讀系列——《接受不完美的勇氣：阿德勒 100 句人生革命》。本書由 100 則精煉的阿德勒語錄與生活解析組成，隨來隨聽、零門檻無壓力。第一夜〈年末自我和解夜〉精選 4 則能幫我們卸下完美主義與自我批判的經典名言，陪大家溫柔為 2026 年畫下句點。\n\n✦ 本夜精讀焦點：\n<pos=0em>1.<indent=2.25em>其實，人生非常單純（名言 1）：別再挺直身子撞五英呎的門框，學會彈性彎身。</indent>\n<pos=0em>2.<indent=2.25em>懷有自卑感很正常（名言 11、12）：區分健康的「自卑感」與逃避的「自卑情結」。</indent>\n<pos=0em>3.<indent=2.25em>破除「基本錯誤」（名言 18）：用具體數字冷靜舉證，粉碎「大家都討厭我」的迷思。</indent>\n<pos=0em>4.<indent=2.25em>認同不完美的勇氣（名言 19）：練習 EVEN IF I'm OK，與現在的自己溫柔和解。</indent>\n\n✦ 入場須知：\n房型為群組加（Group+），加入主辦人（ID：神奇狗狗）之 VRChat 群組即可直接 Join。19:20 集合、19:30 開講，全程不鎖房，不強迫開麥，靜聽或文字交流皆歡迎。",
+   "time_start": "2026-12-26 11:20:00+00",
+   "time_end": "2026-12-26 13:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "VRC阿德勒同好會",
+   "type": "talk",
+   "group_id": "grp_562b5e81-1acc-4d7f-813d-ed014d17feb9",
+   "poster": "/img/4/poster.jpg",
+   "tags": [
+    "讀書會阿德勒",
+    "接受不完美的勇氣",
+    "心理學",
+    "年末療癒",
+    "交流",
+    "靜聽OK"
+   ],
+   "platform": "pq",
+   "recurring_complete": true,
+   "cancelled": false,
+   "owner_id": "N3bvQq0xN43PEgibF3TonONRYrpWWQzA"
+  },
+  {
    "id": "01a28e9a-a360-7371-85dc-cd2216cb3d79",
    "title": "週遊社[射]",
    "description": "活動內容：自製Airsoft⁄Speedsoft地圖，仿照現實世界遊玩\n注意事項：無須準備即可參加，如欲使用自己的模型，請確保模型大小小魚50MB，且能明顯切換紅⁄黃兩色\n相關連結：請參考X․com＠PAEW_VRC",
@@ -99,7 +123,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/4/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "射擊",
     "Airsoft",
@@ -122,7 +146,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -143,12 +167,12 @@
    "type": "gather",
    "group_id": "grp_12089843-6933-4d03-b80b-0295b2fe4130",
    "cal_id": "cal_72f77492-227b-4f12-8758-c23cdc3a9af7",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/7/poster.jpg",
    "tags": [],
    "platform": "pq",
    "recurring_complete": true,
    "cancelled": false
   }
  ],
- "updated_at": "2026-12-19T15:03:50.414Z"
+ "updated_at": "2026-12-20T00:13:51.892Z"
 }
