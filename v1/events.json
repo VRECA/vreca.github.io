@@ -1,23 +1,6 @@
 {
  "data": [
   {
-   "id": "01a2c7c8-f76a-773b-b1d4-3d8af7aba4ab",
-   "title": "HKVRC//Hub & VRC港澳交友群聯合倒數派對",
-   "description": "HKVRC//Hub & VRC港澳交友群聯合舉辦(Group+)\n22:15 集合 (歡迎提前上線聊天拍照等候)\n22:25<s>22:59 第一張大合照 (仮想空間＜ツクヨミ＞【超かぐや姫！】-中央鳥居區域 )\n23:00</s> 自由活動\n23:30~ 前往倒數場地\n23:55 第二張大合照 (VRC NYE 2027 )\n*依實際情況會可能有調整變動\n如參與人數太多部分項目將會改成Group Instance舉辦\n<u>https://vrc.group/VRCHKM.7684</u>\n<u>https://discord.gg/NDt7CDTajE</u>",
-   "time_start": "2026-12-31 14:15:00+00",
-   "time_end": "2026-12-31 17:00:00+00",
-   "instance_type": "group_plus",
-   "group_name": "VRC港澳交友群",
-   "type": "other",
-   "custom_type": "倒數派對",
-   "group_id": "grp_52da5072-af00-4f1c-becc-c788c22c8bf8",
-   "poster": "/img/0/poster.jpg",
-   "tags": [],
-   "platform": "p",
-   "recurring_complete": true,
-   "cancelled": false
-  },
-  {
    "id": "01a2ad80-d358-72f4-830a-96d639107928",
    "title": "週遊社[廳]",
    "description": "活動內容：咖啡、酒精、遊戲、聊天\n活動特點：櫃台陪聊，專人帶玩，在無聊的VRC生活中增添一點樂趣\n注意事項：請使用50MB以內的模型\n相關連結：請參考X․com＠PAEW_VRC",
@@ -27,7 +10,7 @@
    "group_name": "週遊社",
    "type": "gather",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/1/poster.jpg",
+   "poster": "/img/0/poster.jpg",
    "tags": [
     "咖啡廳",
     "桌遊"
@@ -48,12 +31,35 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/2/poster.jpg",
+   "poster": "/img/1/poster.jpg",
    "tags": [
     "兵器",
     "戰鬥",
     "迷宮",
     "遊戲",
+    "PVP"
+   ],
+   "platform": "p",
+   "recurring_mode": "week",
+   "recurring_number": 1,
+   "recurring_complete": false,
+   "cancelled": false
+  },
+  {
+   "id": "01a2b2a6-b940-7479-919f-36ee9c5a7e49",
+   "title": "週遊社[射]",
+   "description": "活動內容：自製Airsoft⁄Speedsoft地圖，仿照現實世界遊玩\n注意事項：無須準備即可參加，如欲使用自己的模型，請確保模型大小小魚50MB，且能明顯切換紅⁄黃兩色\n相關連結：請參考X․com＠PAEW_VRC",
+   "time_start": "2027-01-02 13:00:00+00",
+   "time_end": "2027-01-02 14:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "週遊社",
+   "type": "game",
+   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
+   "poster": "/img/2/poster.jpg",
+   "tags": [
+    "射擊",
+    "Airsoft",
+    "Speedsoft",
     "PVP"
    ],
    "platform": "p",
@@ -80,29 +86,6 @@
    "cancelled": false
   },
   {
-   "id": "01a2b2a6-b940-7479-919f-36ee9c5a7e49",
-   "title": "週遊社[射]",
-   "description": "活動內容：自製Airsoft⁄Speedsoft地圖，仿照現實世界遊玩\n注意事項：無須準備即可參加，如欲使用自己的模型，請確保模型大小小魚50MB，且能明顯切換紅⁄黃兩色\n相關連結：請參考X․com＠PAEW_VRC",
-   "time_start": "2027-01-02 13:00:00+00",
-   "time_end": "2027-01-02 14:00:00+00",
-   "instance_type": "group_plus",
-   "group_name": "週遊社",
-   "type": "game",
-   "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/4/poster.jpg",
-   "tags": [
-    "射擊",
-    "Airsoft",
-    "Speedsoft",
-    "PVP"
-   ],
-   "platform": "p",
-   "recurring_mode": "week",
-   "recurring_number": 1,
-   "recurring_complete": false,
-   "cancelled": false
-  },
-  {
    "id": "01a2b2dd-ad65-72b6-bd29-03b312d88399",
    "title": "週遊社[遊]",
    "description": "活動內容：遊玩各種不同的VRC地圖\n注意事項：歡迎任何想玩遊戲的人，有VR的人更能玩得盡興，根據地圖內容來限制人數，且可能沒有VR會無法遊玩。活動過程中請保持尊重、包容、友善，並盡量優化模型，模型大小小於50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
@@ -112,7 +95,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/4/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -132,7 +115,7 @@
    "group_name": "週遊社",
    "type": "comm",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "書籍",
     "聊天"
@@ -153,7 +136,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/7/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "遊戲",
     "任務",
@@ -167,5 +150,5 @@
    "cancelled": false
   }
  ],
- "updated_at": "2026-12-31T14:09:44.577Z"
+ "updated_at": "2026-12-31T17:04:44.928Z"
 }
