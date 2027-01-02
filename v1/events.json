@@ -1,21 +1,23 @@
 {
  "data": [
   {
-   "id": "01a28639-5249-70dd-bcc3-11bed3f71a23",
-   "title": "VCS月例行聚會",
-   "description": "太空站例行聚會 玩家創作交流、社群分享、歡迎大家一起來！",
-   "time_start": "2027-01-02 13:00:00+00",
-   "time_end": "2027-01-02 13:30:00+00",
-   "instance_type": "group_public",
-   "group_name": "VCS社群太空站",
-   "type": "gather",
-   "group_id": "grp_12089843-6933-4d03-b80b-0295b2fe4130",
-   "cal_id": "cal_72f77492-227b-4f12-8758-c23cdc3a9af7",
+   "id": "01a2d614-307c-77de-966c-4bb123a81afc",
+   "title": "新年不當別人的裁判員｜阿德勒週六輕鬆共讀（免費・可閉麥）",
+   "description": "迎接 2027 第一個週末，不想再為了「改變別人」或「追究對錯」內耗嗎？\n本週從《接受不完美的勇氣》挑出 4 句最實用的阿德勒生活視角，一起在溫暖客廳聊聊「如何把人生決定權拿回自己手上」。\n\n✦ 活動特點：免買書、免報名、全程不鎖房，開麥聊／打字／純掛機靜聽都歡迎！\n✦ 時間地點：1/2（六）19:20 進場、19:30 開聊（至 20:55，方便銜接 21:00 VCS 月聚）\n✦ 入場方式：加入群組 VRCAP.3169（Group+），時間到直接 Join 基地即可。\n✦ 傳送門：<u>https://portaly.cc/baigougou</u> ｜ Discord：<u>https://discord.gg/3eeZtSS3mj</u>",
+   "time_start": "2027-01-02 11:20:00+00",
+   "time_end": "2027-01-02 13:00:00+00",
+   "instance_type": "group_plus",
+   "group_name": "VRC阿德勒同好會",
+   "type": "talk",
+   "group_id": "grp_562b5e81-1acc-4d7f-813d-ed014d17feb9",
    "poster": "/img/0/poster.jpg",
-   "tags": [],
+   "tags": [
+    "讀書會#阿德勒 #交流 #靜聽OK #心理學"
+   ],
    "platform": "pq",
    "recurring_complete": true,
-   "cancelled": false
+   "cancelled": false,
+   "owner_id": "N3bvQq0xN43PEgibF3TonONRYrpWWQzA"
   },
   {
    "id": "01a2b2a6-b940-7479-919f-36ee9c5a7e49",
@@ -41,6 +43,23 @@
    "cancelled": false
   },
   {
+   "id": "01a28639-5249-70dd-bcc3-11bed3f71a23",
+   "title": "VCS月例行聚會",
+   "description": "太空站例行聚會 玩家創作交流、社群分享、歡迎大家一起來！",
+   "time_start": "2027-01-02 13:00:00+00",
+   "time_end": "2027-01-02 13:30:00+00",
+   "instance_type": "group_public",
+   "group_name": "VCS社群太空站",
+   "type": "gather",
+   "group_id": "grp_12089843-6933-4d03-b80b-0295b2fe4130",
+   "cal_id": "cal_72f77492-227b-4f12-8758-c23cdc3a9af7",
+   "poster": "/img/2/poster.jpg",
+   "tags": [],
+   "platform": "pq",
+   "recurring_complete": true,
+   "cancelled": false
+  },
+  {
    "id": "01a2b2dd-ad65-72b6-bd29-03b312d88399",
    "title": "週遊社[遊]",
    "description": "活動內容：遊玩各種不同的VRC地圖\n注意事項：歡迎任何想玩遊戲的人，有VR的人更能玩得盡興，根據地圖內容來限制人數，且可能沒有VR會無法遊玩。活動過程中請保持尊重、包容、友善，並盡量優化模型，模型大小小於50MB\n相關連結：活動細節請參考X․com＠PAEW_VRC",
@@ -50,7 +69,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/2/poster.jpg",
+   "poster": "/img/3/poster.jpg",
    "tags": [
     "遊戲"
    ],
@@ -70,7 +89,7 @@
    "group_name": "週遊社",
    "type": "comm",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/3/poster.jpg",
+   "poster": "/img/4/poster.jpg",
    "tags": [
     "書籍",
     "聊天"
@@ -91,7 +110,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/4/poster.jpg",
+   "poster": "/img/5/poster.jpg",
    "tags": [
     "遊戲",
     "任務",
@@ -114,7 +133,7 @@
    "group_name": "週遊社",
    "type": "gather",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/5/poster.jpg",
+   "poster": "/img/6/poster.jpg",
    "tags": [
     "咖啡廳",
     "桌遊"
@@ -135,7 +154,7 @@
    "group_name": "週遊社",
    "type": "game",
    "group_id": "grp_bd99a04c-7b65-46e7-90b4-769b84705946",
-   "poster": "/img/6/poster.jpg",
+   "poster": "/img/7/poster.jpg",
    "tags": [
     "兵器",
     "戰鬥",
@@ -150,5 +169,5 @@
    "cancelled": false
   }
  ],
- "updated_at": "2027-01-01T15:04:48.923Z"
+ "updated_at": "2027-01-02T11:09:53.026Z"
 }
